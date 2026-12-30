@@ -7,9 +7,9 @@ import { useQuery } from "@tanstack/react-query";
 
 function OrderListFallback() {
   return (
-    <li className="rounded-md border bg-white p-4 animate-pulse">
+    <li className="rounded-md border bg-card p-4 animate-pulse">
       <div className="flex items-center justify-between">
-        <div className="h-4 bg-gray-200 rounded w-1/3"></div>
+        <div className="h-4 bg-muted rounded w-1/3"></div>
         <div className="h-6 bg-brand/50 rounded w-1/5"></div>
       </div>
     </li>
@@ -46,7 +46,7 @@ export default function Orders() {
     return (
       <main className="container mx-auto px-4 py-10">
         <h1 className="mb-6 text-2xl font-bold">Mis pedidos</h1>
-        <p className="text-red-500">❌ Error al cargar los pedidos. ¿Estás logueado?</p>
+        <p className="text-destructive">❌ Error al cargar los pedidos. ¿Estás logueado?</p>
       </main>
     );
   }
@@ -56,7 +56,7 @@ export default function Orders() {
     return (
       <main className="container mx-auto px-4 py-10">
         <h1 className="mb-6 text-2xl font-bold">Mis pedidos</h1>
-        <p className="text-gray-500">Aún no has realizado ningún pedido.</p>
+        <p className="text-muted-foreground">Aún no has realizado ningún pedido.</p>
       </main>
     );
   }
@@ -68,9 +68,9 @@ export default function Orders() {
       <h1 className="mb-6 text-2xl font-bold">Mis pedidos</h1>
       <ul className="space-y-3">
         {orders.map((o) => (
-          <li key={o.id} className="rounded-md border bg-white p-4">
+          <li key={o.id} className="rounded-md border bg-card p-4">
             <div className="flex items-center justify-between">
-              <span className="text-sm text-gray-600">{new Date(o.createdAt).toLocaleString()}</span>
+              <span className="text-sm text-muted-foreground">{new Date(o.createdAt).toLocaleString()}</span>
               <span className="font-semibold text-brand">{formatPrice(o.total)}</span>
             </div>
           </li>

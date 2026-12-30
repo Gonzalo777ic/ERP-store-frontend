@@ -8,8 +8,8 @@ export default function ProductCard({ product }: { product: Product }) {
   const addToCart = useCartStore((s) => s.addToCart);
 
   return (
-    <div className="group rounded-lg border bg-white p-3 shadow-sm transition hover:shadow-md">
-      <Link to={`/product/${product.id}`} className="block overflow-hidden rounded-md bg-gray-50">
+    <div className="group rounded-lg border bg-card p-3 shadow-sm transition hover:shadow-md">
+      <Link to={`/product/${product.id}`} className="block overflow-hidden rounded-md bg-muted/50">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={product.imageUrl || "/placeholder.svg"}
@@ -19,7 +19,7 @@ export default function ProductCard({ product }: { product: Product }) {
         />
       </Link>
       <div className="mt-3">
-        <Link to={`/product/${product.id}`} className="line-clamp-1 font-medium text-gray-900">
+        <Link to={`/product/${product.id}`} className="line-clamp-1 font-medium text-card-foreground">
           {product.name}
         </Link>
         <p className="mt-1 text-brand font-semibold">{formatPrice(product.price)}</p>

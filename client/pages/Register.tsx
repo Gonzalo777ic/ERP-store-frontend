@@ -20,7 +20,7 @@ export default function Register() {
   return (
     <main className="container mx-auto max-w-md px-4 py-10">
       <h1 className="mb-6 text-2xl font-bold">Crear cuenta</h1>
-      <form onSubmit={onSubmit} className="space-y-4 rounded-md border bg-white p-6">
+      <form onSubmit={onSubmit} className="space-y-4 rounded-md border bg-card p-6">
         <div className="grid gap-2">
           <label className="text-sm">Nombre</label>
           <input value={name} onChange={(e)=>setName(e.target.value)} required className="rounded-md border px-4 py-2" />
@@ -33,8 +33,8 @@ export default function Register() {
           <label className="text-sm">Contraseña</label>
           <input type="password" value={password} onChange={(e)=>setPassword(e.target.value)} required className="rounded-md border px-4 py-2" />
         </div>
-        <button type="submit" className="w-full rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand/90">Registrarme</button>
-        <p className="text-center text-sm text-gray-600">¿Ya tienes cuenta? <Link to="/login" className="text-brand hover:underline">Entrar</Link></p>
+        <button type="submit" className="w-full rounded-md bg-brand px-4 py-2 font-medium text-primary-foreground hover:bg-brand/90">Registrarme</button>
+        <p className="text-center text-sm text-muted-foreground">¿Ya tienes cuenta? <Link to="/login" className="text-brand hover:underline">Entrar</Link></p>
       </form>
     </main>
   );

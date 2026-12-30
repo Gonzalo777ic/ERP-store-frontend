@@ -6,7 +6,7 @@ import { useAuth } from "@/hooks/useAuth";
 function FallbackLoader() {
   return (
     <div className="flex justify-center items-center h-screen">
-      <p className="text-gray-500">Verificando autenticación...</p>
+      <p className="text-muted-foreground">Verificando autenticación...</p>
     </div>
   );
 }

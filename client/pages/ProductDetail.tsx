@@ -31,13 +31,13 @@ export default function ProductDetail() {
 
   return (
     <main className="container mx-auto grid gap-8 px-4 py-10 md:grid-cols-2">
-      <div className="overflow-hidden rounded-xl border bg-white">
+      <div className="overflow-hidden rounded-xl border bg-card">
         <img src={product.imageUrl || "/placeholder.svg"} alt={product.name} className="w-full object-cover" />
       </div>
       <div>
         <h1 className="text-3xl font-bold">{product.name}</h1>
         <p className="mt-2 text-2xl text-brand font-semibold">{formatPrice(product.price)}</p>
-        <p className="mt-4 text-gray-600">{product.description || "Descripción no disponible."}</p>
+        <p className="mt-4 text-muted-foreground">{product.description || "Descripción no disponible."}</p>
         <Button onClick={() => addToCart(product)} className="mt-6 bg-brand hover:bg-brand/90">Agregar al carrito</Button>
       </div>
     </main>

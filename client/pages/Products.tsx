@@ -48,7 +48,7 @@ export default function Products() {
       {loading ? (
         <Loader />
       ) : failed ? (
-        <p className="text-sm text-red-600">No se pudo leer el catálogo.</p>
+        <p className="text-sm text-destructive">No se pudo leer el catálogo.</p>
       ) : (
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
           {filtered.map((p) => (
@@ -59,7 +59,7 @@ export default function Products() {
 
       <div className="mt-8 flex items-center justify-center gap-2">
         <button onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-md border px-3 py-1.5 text-sm">Anterior</button>
-        <span className="text-sm text-gray-600">Página {page}</span>
+        <span className="text-sm text-muted-foreground">Página {page}</span>
         <button onClick={() => setPage((p) => p + 1)} className="rounded-md border px-3 py-1.5 text-sm">Siguiente</button>
       </div>
     </main>
